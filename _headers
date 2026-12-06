@@ -1,0 +1,91 @@
+# Canonical URLs: each demo page is a raw preview of a template that has its
+# own page on formbold.com. Point search engines there so the two don't
+# compete. Sent as a header because the HTML files are copy-paste snippets
+# without a <head>.
+
+/html-address-form
+  Link: <https://formbold.com/templates/address-form-template>; rel="canonical"
+
+/html-application-form
+  Link: <https://formbold.com/templates/application-form>; rel="canonical"
+
+/html-appoinment-form
+  Link: <https://formbold.com/templates/appointment-form>; rel="canonical"
+
+/html-change-request-form
+  Link: <https://formbold.com/templates/change-request-form-template>; rel="canonical"
+
+/html-chat-box-bubble-form
+  Link: <https://formbold.com/templates/chatbox-form>; rel="canonical"
+
+/html-consent-form
+  Link: <https://formbold.com/templates/consent-form>; rel="canonical"
+
+/html-contact-form
+  Link: <https://formbold.com/templates/contact-form>; rel="canonical"
+
+/html-contact-form-2
+  Link: <https://formbold.com/templates/simple-contact-form>; rel="canonical"
+
+/html-contact-form-3
+  Link: <https://formbold.com/templates/contact-form-with-attachment-and-file-upload>; rel="canonical"
+
+/html-donation-form
+  Link: <https://formbold.com/templates>; rel="canonical"
+
+/html-email-subscription-form
+  Link: <https://formbold.com/templates/email-subscription-form>; rel="canonical"
+
+/html-email-subscription-form-2
+  Link: <https://formbold.com/templates/newsletter-subscription-form>; rel="canonical"
+
+/html-employee-availability-form
+  Link: <https://formbold.com/templates/employee-availability-form-template>; rel="canonical"
+
+/html-event-form
+  Link: <https://formbold.com/templates/event-registration-form>; rel="canonical"
+
+/html-event-registration-form
+  Link: <https://formbold.com/templates/event-registration-form>; rel="canonical"
+
+/html-event-sponsorship-form
+  Link: <https://formbold.com/templates/event-sponsorship-form-template>; rel="canonical"
+
+/html-feedback-form
+  Link: <https://formbold.com/templates/feedback-form>; rel="canonical"
+
+/html-feedback-survey-form
+  Link: <https://formbold.com/templates/survey-form>; rel="canonical"
+
+/html-file-upload-form
+  Link: <https://formbold.com/templates/file-upload>; rel="canonical"
+
+/html-hiring-form
+  Link: <https://formbold.com/templates/hiring-form-template>; rel="canonical"
+
+/html-inquiry-form
+  Link: <https://formbold.com/templates/inquiry-form-template>; rel="canonical"
+
+/html-lead-form
+  Link: <https://formbold.com/templates/inquiry-form-template>; rel="canonical"
+
+/html-multistep-form
+  Link: <https://formbold.com/templates/multi-step-form>; rel="canonical"
+
+/html-quiz-form
+  Link: <https://formbold.com/templates/quiz-form>; rel="canonical"
+
+/html-registration-form
+  Link: <https://formbold.com/templates/registration-form>; rel="canonical"
+
+/html-reimbursement-form
+  Link: <https://formbold.com/templates/reimbursement-form-template>; rel="canonical"
+
+/html-reservation-form
+  Link: <https://formbold.com/templates/restaurant-reservation-form>; rel="canonical"
+
+/html-survey-form
+  Link: <https://formbold.com/templates/survey-form>; rel="canonical"
+
+/html-travel-request-form
+  Link: <https://formbold.com/templates/travel-request-form-template>; rel="canonical"
